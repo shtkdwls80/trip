@@ -1,0 +1,190 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>나트랑·달랏 가족여행</title>
+<style>
+:root{--bg:#f3f7f8;--cd:#fff;--tx:#12262b;--mu:#688086;--pr:#0e7c86;--p2:#e0f2f4;--ac:#ff6b57;--ln:#e2eaec;--mp:#e8f1f2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1618;--cd:#152326;--tx:#e8f1f2;--mu:#8ba4a9;--pr:#3bb8c3;--p2:#16373b;--ln:#25393d;--mp:#11272a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1618;--cd:#152326;--tx:#e8f1f2;--mu:#8ba4a9;--pr:#3bb8c3;--p2:#16373b;--ln:#25393d;--mp:#11272a;color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif}
+#app{max-width:480px;margin:0 auto;padding:14px 14px 40px}
+h1{font-size:20px;margin:4px 0 2px}.sub{color:var(--mu);font-size:13px}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:12px}
+.dd{background:var(--ac);color:#fff;font-weight:700;border-radius:999px;padding:6px 12px;font-size:13px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.tab{flex:0 0 auto;border:1px solid var(--ln);background:var(--cd);color:var(--tx);border-radius:14px;padding:8px 12px;text-align:center;min-width:64px;font:inherit}
+.tab b{display:block;font-size:15px}.tab small{color:var(--mu);font-size:11px}
+.tab.on{background:var(--pr);border-color:var(--pr);color:#fff}.tab.on small{color:#d6f1f3}
+.tab i{display:block;font-style:normal;font-size:10px;color:var(--ac);font-weight:700}.tab.on i{color:#fff}
+.card{background:var(--cd);border:1px solid var(--ln);border-radius:18px;padding:14px;margin-bottom:12px}
+.card h2{font-size:17px;margin:0 0 4px}.rt{color:var(--pr);font-size:13px;font-weight:600}
+.stay{font-size:12.5px;color:var(--mu);margin-top:6px}
+.map{background:var(--mp);border-radius:14px;overflow:hidden;margin-top:10px;position:relative}
+.map svg,.map iframe{display:block;width:100%;height:250px;border:0}
+.lg{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--mu);margin:8px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:0;border-radius:12px;padding:10px 14px;font:inherit;font-size:13.5px;font-weight:600;background:var(--pr);color:#fff;text-decoration:none;display:inline-block;cursor:pointer}
+.btn.g{background:var(--p2);color:var(--pr)}
+.pop{background:var(--p2);border-radius:12px;padding:10px 12px;margin-top:8px;font-size:13.5px}
+.pop p{margin:4px 0 8px}
+.tag{font-size:11px;border-radius:6px;padding:2px 6px;background:var(--ac);color:#fff;margin-left:6px;font-weight:600}.tag.e{background:#f0a93b}
+.st{display:flex;gap:12px;padding:12px 4px;border-top:1px solid var(--ln);cursor:pointer}
+.st:first-child{border-top:0}
+.st .t{width:46px;flex:0 0 46px;color:var(--mu);font-size:12.5px;padding-top:2px}
+.st .n{width:26px;height:26px;border-radius:50%;background:var(--pr);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex:0 0 26px}
+.st .n.x{background:var(--mu)}
+.st b{font-size:15px}.st small{display:block;color:var(--mu);font-size:12.5px;margin-top:2px}
+.st.now{background:var(--p2);border-radius:12px;border-top-color:transparent}
+.st.now .t{color:var(--ac);font-weight:700}
+.sh{position:fixed;inset:0;background:var(--bg);overflow:auto;z-index:20;padding:calc(env(safe-area-inset-top,0px) + 12px) 14px 40px}
+.sh>div{max-width:480px;margin:0 auto}
+.bk{background:none;border:0;color:var(--pr);font:inherit;font-weight:700;font-size:15px;padding:6px 0;cursor:pointer}
+.kv{display:grid;grid-template-columns:70px 1fr;gap:6px 10px;font-size:14px;margin-top:8px}
+.kv span{color:var(--mu)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#12262bee;color:#fff;border-radius:12px;padding:10px 14px;font-size:13px;z-index:40;display:none}
+:root{--bg:#f2f2f7;--cd:#fff;--ln:#e5e5ea}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--cd:#1c1c1e;--ln:#38383a}}
+.lt h1{font-size:34px;font-weight:800;letter-spacing:-.5px;margin:2px 0 14px}
+.hero{background:linear-gradient(135deg,#0a84ff,#30c3d4);color:#fff;border-radius:22px;padding:18px;cursor:pointer;box-shadow:0 8px 24px #0a84ff33}
+.hl{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600}
+.hero .dd{background:#ffffff33}.hero h2{font-size:24px;margin:12px 0 4px}.hs{font-size:13px;opacity:.9}
+.hn{background:#ffffff2b;border-radius:12px;padding:10px 12px;margin-top:14px;font-size:14px}
+.hb{margin-top:12px;text-align:right;font-weight:700;font-size:14px}
+.gh{font-size:13px;color:var(--mu);margin:22px 0 6px 6px}
+.gl{background:var(--cd);border-radius:14px;overflow:hidden}
+.gr{display:flex;align-items:center;gap:12px;padding:11px 14px;cursor:pointer;border-top:.5px solid var(--ln)}.gr:first-child{border-top:0}.gr:active{background:var(--p2)}
+.dc{width:44px;height:44px;border-radius:12px;background:var(--p2);color:var(--pr);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;flex:0 0 44px}.dc b{font-size:17px}.dc small{font-size:10.5px}.dc.t{background:var(--ac);color:#fff}
+.gx{flex:1;min-width:0}.gx b{font-size:16px;font-weight:600}.gx small{display:block;color:var(--mu);font-size:12.5px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ch{color:#c4c4c8;font-size:22px}
+.wx{text-align:center;flex:0 0 58px;line-height:1.25}.wx i{font-style:normal;font-size:22px;display:block}.wx b{font-size:12px;color:#ff6b57}.wx s{text-decoration:none;font-size:12px;color:#3a8dff}.wx small{display:block;font-size:10px;color:var(--mu);margin:0}
+@keyframes pl{0%{r:8;opacity:.6}100%{r:22;opacity:0}}.pu{animation:pl 1.6s infinite}
+</style></head><body><div id="app"></div><div id="toast"></div>
+<script>
+const CR='Cam Ranh International Airport',H1='Thai Binh Cam Ranh 2 Hotel',H2='Auriluna Hotel Dalat',H3='RIS Panorama Nha Trang';
+const D=[
+{d:'2026-12-17',w:'목',a:'출국',ti:'출국 · 깜란 도착',rt:'김해 → 깜란 (공항→숙소)',stay:'🏨 타이빈 깜란 2 호텔 · 쿼드러플룸 1박 33,974원',
+s:[{t:'17:00',n:'김해공항 도착',x:1,q:'Gimhae International Airport',fee:'항공 에어부산 BX755 (A321)',mn:'19:30 출발 → 22:40 현지 도착',nt:'출발 2~3시간 전 도착 권장'},
+{t:'22:40',n:'깜란 국제공항 도착',la:11.9982,lo:109.2194,q:CR,fee:'—',mn:'입국 · 짐 수령 · 숙소 이동',nt:'BIDV ATM: 입국장 5번 게이트 왼쪽 승강기/에스컬레이터 부근'},
+{t:'심야',n:'타이빈 깜란 2 호텔 체크인',la:11.915,lo:109.138,q:H1,fee:'쿼드러플룸 1박 33,974원',mn:'4인 객실',nt:'다음 날 09:00 출발 (판랑 사막)'}],
+f:[['깜란 로컬 쌀국수 (검색: Phở Cam Ranh)','l','소고기 쌀국수 Phở bò',11.917,109.141,'Pho Cam Ranh']]},
+{d:'2026-12-18',w:'금',a:'판랑→달랏',ti:'판랑 사막 투어 → 달랏',rt:'깜란 → 판랑(1h30) → 달랏(약 3h)',stay:'🏨 Auriluna Hotel Dalat · 패밀리룸 3박 133,805원 (1박 44,601원)',
+s:[{t:'09:00',n:'숙소 출발',la:11.915,lo:109.138,q:H1,fee:'이동+사막투어 약 16만원',mn:'HT나트랑 예약 · 7인 SUV 3,150,000동 (사막 지프 600,000동 포함)',nt:'총괄표 이동비 18만원 표기 — 확정 금액은 예약서 확인'},
+{t:'10:00',n:'판랑 사막',la:11.52,lo:109.03,q:'Nam Cuong sand dunes Phan Rang',fee:'투어 패키지에 포함',mn:'지프 사막 투어 (지프 600,000동 포함)',nt:'선택 후보: 티엔티엔동물원 · 항라이 · 포도원'},
+{t:'12:00',n:'점심 식사',la:11.563,lo:108.99,q:'Phan Rang lunch',fee:'~1인 약 100,000~200,000동',mn:'판랑 명물 양고기(Cừu) 또는 국수류',nt:'지도의 맛집 아이콘 참고'},
+{t:'13:00',n:'포 클롱가라이 사원',la:11.5543,lo:108.9514,q:'Po Klong Garai Cham Towers',fee:'20,000동/1인 (≈1,000원)',mn:'참 유적 관람',nt:''},
+{t:'14:00',n:'판랑 → 달랏 이동 (약 3h)',x:1,q:'Da Lat',fee:'—',mn:'차량 이동',nt:'고갯길 · 멀미약 챙기기'},
+{t:'17:00',n:'달랏 도착 · 체크인 · 휴식',la:11.942,lo:108.44,q:H2,fee:'패밀리룸 3박 133,805원',mn:'1박 44,601원',nt:''},
+{t:'18:00',n:'달랏 니콜라스바리 대성당',la:11.9387,lo:108.4423,q:'Da Lat Cathedral (Con Ga)',fee:'~외관 관람 무료',mn:'분홍빛 성당 (일명 닭 성당)',nt:''},
+{t:'19:00',n:'람비엔 광장',la:11.9446,lo:108.442,q:'Lam Vien Square Da Lat',fee:'~무료',mn:'쑤언흐엉 호수 옆 광장 · 야시장 인접',nt:''}],
+f:[['Nem nướng Bà Hùng 넴느엉','f','넴느엉 (구운 돼지고기 롤쌈)',11.9475,108.4385,'Nem nuong Ba Hung Da Lat'],['달랏 야시장 반짱능','l','반짱능 (베트남식 피자) + 따뜻한 두유',11.9425,108.4378,'Da Lat Night Market']]},
+{d:'2026-12-19',w:'토',a:'달랏',ti:'폭포 · 사원 · 케이블카',rt:'달랏 시내 · 다딴라 · 죽림사 · 린푸억사',stay:'🏨 Auriluna Hotel Dalat',
+s:[{t:'07:30',n:'다딴라 폭포 (07:30~16:00)',la:11.9007,lo:108.4488,q:'Datanla Waterfall',fee:'~입장료 포함 여부 현장 확인',mn:'그랩: 다딴라 뉴알파인코스터 / 버스: 야시장→다딴라폭포',nt:''},
+{t:'08:00',n:'뉴 알파인코스터 3 (왕복)',la:11.901,lo:108.449,q:'Datanla Alpine Coaster',fee:'250,000동/성인 (왕복) ≈12,500원',mn:'왕복으로 탑승',nt:'1인 기준'},
+{t:'09:00',n:'죽림사원 (그랩 이동)',la:11.9028,lo:108.429,q:'Truc Lam Zen Monastery Da Lat',fee:'~무료~소액',mn:'호수 전망 선종 사원',nt:''},
+{t:'10:00',n:'케이블카 (편도)',la:11.904,lo:108.431,q:'Dalat Cable Car Truc Lam station',fee:'~편도 약 100,000동 내외',mn:'죽림사 ↔ 로빈힐 구간',nt:'편도만 탑승'},
+{t:'11:00',n:'로빈힐 전망대',la:11.9245,lo:108.4345,q:'Robin Hill Da Lat',fee:'~케이블카 요금에 포함/현장 확인',mn:'달랏 시내 전망',nt:''},
+{t:'13:00',n:'달랏 기차역',la:11.9432,lo:108.456,q:'Da Lat Railway Station',fee:'~기차 편도 요금은 시간표 시트 참고',mn:'기차 타고 린푸억사원 이동',nt:'엑셀 "달랏 기차역 시간표" 시트 참고'},
+{t:'이후',n:'린푸억 사원 (기차 편도)',la:11.977,lo:108.487,q:'Linh Phuoc Pagoda Da Lat',fee:'~무료',mn:'조각 모자이크 사원',nt:'선택 후보: 클레이터널 · 링선사'}],
+f:[['Lẩu gà lá é Tao Ngộ','f','허브 닭전골 (Lẩu gà lá é)',11.9455,108.4332,'Lau ga la e Tao Ngo Da Lat'],['달랏 반미 씨우마이 노점','l','Bánh mì xíu mại (미트볼 반미)',11.939,108.439,'Banh mi xiu mai Da Lat']]},
+{d:'2026-12-20',w:'일',a:'달랏',ti:'몽고랜드 · 크레이지하우스',rt:'달랏 시내',stay:'🏨 Auriluna Hotel Dalat',
+s:[{t:'09:00',n:'몽고랜드 (07:00~17:30)',la:11.957,lo:108.45,q:'Mongo Land Da Lat',fee:'콤보2 성인 140,000동 ≈7,000~7,700원',mn:'콤보2 (입장 + 체험 구성)',nt:'콤보 구성은 현장 확인'},
+{t:'12:00',n:'크레이지 하우스',la:11.9355,lo:108.4306,q:'Hang Nga Crazy House',fee:'~약 60,000동',mn:'동화 같은 건축 · 자유 관람',nt:''},
+{t:'14:00',n:'람비엔(랑비엔) 공원',la:11.9446,lo:108.442,q:'Lam Vien Square Da Lat',fee:'~무료',mn:'산책 · 호수 풍경',nt:''}],
+f:[['Cà phê Túi Mơ To','f','분위기 카페 · 커피 & 디저트',11.9375,108.4352,'Tui Mo To cafe Da Lat'],['달랏 야시장 먹거리','l','야시장 구이·두유·반짱능',11.9425,108.4378,'Da Lat Night Market']]},
+{d:'2026-12-21',w:'월',a:'→나트랑',ti:'달랏 → 나트랑 이동',rt:'달랏(10:00) → 나트랑(13:30)',stay:'🏨 RIS 파노라마 나트랑 · 디럭스 패밀리 씨뷰 125,906원 (1박 62,953원)',
+s:[{t:'09:00',n:'버스 탑승 (1 Phan Chu Trinh)',la:11.944,lo:108.4385,q:'1 Phan Chu Trinh, Da Lat',fee:'1,000,000동 ≈5.3만원 (총괄표 기재)',mn:'10:00 출발 → 13:30 나트랑 도착 (Vexere 예약)',nt:'예약 시트 확인'},
+{t:'13:30',n:'RIS 파노라마 나트랑 체크인',la:12.242,lo:109.1965,q:H3,fee:'디럭스 패밀리 씨뷰 125,906원',mn:'1박 62,953원',nt:''},
+{t:'15:00',n:'담 시장',la:12.2515,lo:109.1925,q:'Dam Market Nha Trang',fee:'~입장 무료 · 간식 1~3만동',mn:'기념품 · 건어물 · 먹거리',nt:''}],
+f:[['Nem nướng Đặng Văn Quyên','f','넴느엉 (구운 돼지고기 롤쌈)',12.244,109.193,'Nem nuong Dang Van Quyen Nha Trang'],['담시장 먹거리 골목','l','Bún cá · Bánh canh chả cá (생선 국수)',12.251,109.193,'Dam Market Nha Trang food']]},
+{d:'2026-12-22',w:'화',a:'나트랑',ti:'참탑 · 원숭이섬',rt:'나트랑',stay:'🏨 RIS 파노라마 나트랑',
+s:[{t:'09:00',n:'뽀나가르 참탑',la:12.265,lo:109.1955,q:'Ponagar Cham Towers Nha Trang',fee:'~약 30,000동',mn:'참 유적 · 나트랑대학교 근처',nt:''},
+{t:'이후',n:'원숭이섬 · 롱푸 투어 선착장',la:12.28,lo:109.2,q:'Long Phu tourist pier Nha Trang',fee:'~투어 약 250,000동 내외 (업체별 상이)',mn:'화란섬 · 원숭이섬 투어',nt:'예약처에 선착장 위치 재확인'}],
+f:[['Lạc Cảnh 꼬치 BBQ','f','직접 구워 먹는 꼬치 · 해산물',12.2495,109.196,'Lac Canh Nha Trang'],['포나가르 근처 분짜까','l','Bún chả cá (어묵 쌀국수)',12.262,109.194,'Bun cha ca Nha Trang']]},
+{d:'2026-12-23',w:'수',a:'스파',ti:'아이리조트 스파',rt:'나트랑',stay:'🏨 RIS 파노라마 나트랑',
+s:[{t:'09:00',n:'아이리조트 머드스파',la:12.295,lo:109.188,q:'I-Resort Nha Trang',fee:'~프로그램별 약 400,000~700,000동',mn:'머드·온천 스파 (패키지 미정)',nt:'패키지 선택 필요'}],
+f:[['Hải sản Bé Mặn','f','해산물 요리 (게·새우)',12.2575,109.196,'Be Man seafood Nha Trang'],['Lạc Cảnh 꼬치 BBQ','l','꼬치구이',12.2495,109.196,'Lac Canh Nha Trang']]},
+{d:'2026-12-24',w:'목',a:'귀국',ti:'귀국',rt:'나트랑 → 깜란공항 → 귀국',stay:'✈ 23:45 진에어 LJ750 (B737-800)',
+s:[{t:'21:00',n:'깜란 공항 (23:45 출발)',la:11.9982,lo:109.2194,q:CR,fee:'항공 진에어 LJ750',mn:'23:45 출발 · 귀국',nt:'나트랑→공항 약 1시간 · 체크인 여유 있게'}],
+f:[['깜란 로컬 쌀국수','l','소고기 쌀국수 Phở bò',11.99,109.2,'Pho Cam Ranh']]}];
+const U=(p,o)=>'https://www.google.com/maps/'+p+'?api=1&'+Object.entries(o).map(([k,v])=>k+'='+encodeURIComponent(v)).join('&');
+const pl=q=>U('search/',{query:q}),nav=q=>U('dir/',{destination:q,travelmode:'driving'});
+const hv=(a,b,c,d)=>{const r=Math.PI/180,x=(c-a)*r,y=(d-b)*r,h=Math.sin(x/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)**2;return 12742*Math.asin(Math.sqrt(h))};
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const T=ymd(new Date());
+let di=Math.max(0,D.findIndex(x=>x.d>=T)); if(T>D[D.length-1].d)di=D.length-1;
+let si=null,pop=null,gm=false,me=null,watch=0,hm=true;
+const $=s=>document.querySelector(s);
+const EB=()=>'about:blank';
+const toast=m=>{const t=$('#toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2600)};
+function fee(f){return f&&f[0]==='~'?f.slice(1)+' <span class="tag e">추정</span>':f}
+function svg(M,path){
+ const P=M.concat(path||[]);if(!P.length)return '<div style="padding:90px 0;text-align:center;color:var(--mu)">표시할 위치가 없어요</div>';
+ const a=Math.min(...P.map(p=>p.la)),b=Math.max(...P.map(p=>p.la)),c=Math.min(...P.map(p=>p.lo)),e=Math.max(...P.map(p=>p.lo));
+ const k=Math.cos((a+b)/2*Math.PI/180),dy=Math.max(b-a,.006),dx=Math.max((e-c)*k,.006),W=340,Hh=250,pd=30,s=Math.min((W-2*pd)/dx,(Hh-2*pd)/dy),ox=(W-dx*s)/2,oy=(Hh-dy*s)/2;
+ const X=lo=>(ox+(lo-c)*k*s).toFixed(1),Y=la=>(oy+(b-la)*s).toFixed(1);
+ let o='<svg viewBox="0 0 340 250">';
+ for(let i=1;i<8;i++)o+=`<path d="M${i*42.5} 0V250M0 ${i*31.2}H340" stroke="var(--ln)" stroke-width=".6"/>`;
+ const S=M.filter(m=>m.ty==='s');
+ if(S.length>1)o+=`<polyline fill="none" stroke="var(--pr)" stroke-width="3" stroke-linejoin="round" stroke-dasharray="1 0" opacity=".55" points="${S.map(m=>X(m.lo)+','+Y(m.la)).join(' ')}"/>`;
+ if(path&&path.length>1)o+=`<polyline fill="none" stroke="var(--ac)" stroke-width="3" stroke-dasharray="6 5" points="${path.map(m=>X(m.lo)+','+Y(m.la)).join(' ')}"/>`;
+ M.filter(m=>m.ty==='f').forEach(m=>{const x=X(m.lo),y=Y(m.la);o+=`<g data-k="f${m.i}" style="cursor:pointer"><rect x="${x-12}" y="${y-12}" width="24" height="24" rx="8" fill="${m.fk==='f'?'#ffb84d':'#7bcf8e'}" stroke="#fff" stroke-width="1.5"/><text x="${x}" y="${+y+5}" font-size="14" text-anchor="middle">${m.fk==='f'?'🍜':'🌿'}</text></g>`});
+ S.forEach(m=>{const x=X(m.lo),y=Y(m.la);o+=`<g data-k="s${m.i}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="12" fill="${m.hi?'var(--ac)':'var(--pr)'}" stroke="#fff" stroke-width="2"/><text x="${x}" y="${+y+4.5}" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">${m.no}</text></g>`});
+ M.filter(m=>m.ty==='m').forEach(m=>{const x=X(m.lo),y=Y(m.la);o+=`<circle class="pu" cx="${x}" cy="${y}" r="8" fill="#2f7cff"/><circle cx="${x}" cy="${y}" r="7" fill="#2f7cff" stroke="#fff" stroke-width="2.5"/>`});
+ return o+'</svg>'}
+function marks(d,only){let n=0;const M=[];d.s.forEach((s,i)=>{if(s.la==null||s.x)return;n++;if(only==null||only===i)M.push({ty:'s',i,no:n,la:s.la,lo:s.lo,hi:only===i})});
+ return M}
+function foodM(d,near){return d.f.map((f,i)=>({ty:'f',i,fk:f[1],la:f[3],lo:f[4]})).filter(m=>!near||hv(near.la,near.lo,m.la,m.lo)<4)}
+function meOK(M){if(!me||!M.length)return false;const c=M[0];return hv(me.la,me.lo,c.la,c.lo)<150}
+function popF(d,i){const f=d.f[i];return `<div class="pop"><b>${f[1]==='f'?'🍜':'🌿'} ${f[0]}</b><span class="tag">${f[1]==='f'?'유명 맛집':'로컬 맛집'}</span><p>대표 메뉴 · ${f[2]}</p><div class="row"><a class="btn g" target="_blank" rel="noopener" href="${pl(f[5])}">지도에서 보기</a><a class="btn g" target="_blank" rel="noopener" href="${nav(f[5])}">길찾기</a></div></div>`}
+function nowIdx(d){if(d.d!==T)return -1;const n=new Date(),m=n.getHours()*60+n.getMinutes();let r=-1;d.s.forEach((s,i)=>{if(/^\d\d:\d\d$/.test(s.t)&&+s.t.slice(0,2)*60+ +s.t.slice(3)<=m)r=i});return r}
+const W=[['⛅',29,23,'깜란'],['🌤',23,14,'달랏'],['🌤',23,14,'달랏'],['🌤',23,14,'달랏'],['🌦',28,22,'나트랑'],['🌦',28,22,'나트랑'],['🌦',28,22,'나트랑'],['🌦',28,22,'나트랑']];
+function home(){
+ const a=new Date(D[0].d+'T00:00:00'),dd=Math.ceil((a-new Date(T+'T00:00:00'))/864e5),f=D[di],lab=f.d===T?'오늘의 일정':T>D[7].d?'마지막 일정':'첫날 일정',fs=f.s.find(s=>!s.x)||f.s[0];
+ let h=`<div class="lt"><div class="sub">12/17 – 12/24 · 7박 8일</div><h1>나트랑·달랏</h1></div><div class="hero" data-o="${di}"><div class="hl"><span>${lab}</span><span class="dd">${dd>0?'D-'+dd:dd===0?'D-DAY':T<=D[7].d?'여행 중':'다녀옴'}</span></div><h2>${f.ti}</h2><div class="hs">${+f.d.slice(5,7)}월 ${+f.d.slice(8)}일 ${f.w}요일 · ${f.rt}</div><div class="hn"><b>${fs.t}</b> ${fs.n}</div><div class="hb">일정 보기 ›</div></div><div class="gh">전체 일정</div><div class="gl">`;
+ D.forEach((x,i)=>h+=`<div class="gr" data-o="${i}"><div class="dc ${x.d===T?'t':''}"><b>${+x.d.slice(8)}</b><small>${x.w}</small></div><div class="gx"><b>${x.ti}</b><small>${x.rt}</small></div><div class="wx"><i>${W[i][0]}</i><b>${W[i][1]}°</b> <s>${W[i][2]}°</s><small>${W[i][3]}</small></div><span class="ch">›</span></div>`);
+ return h+'</div><div class="sub" style="text-align:center;margin-top:14px">요금 옆 “추정” 표시는 현장 확인이 필요해요<br>날씨는 12월 평년 기준 대략값이에요 (실시간 예보 아님)</div>'}
+function R(){
+ if(hm){$('#app').innerHTML=home();return}
+ const d=D[di],a=new Date(D[0].d+'T00:00:00'),dd=Math.ceil((a-new Date(T+'T00:00:00'))/864e5);
+ let h=`<div class="hd"><button class="bk" data-a="home">‹ 일정</button><div class="dd">${dd>0?'D-'+dd:dd===0?'D-DAY':T<=D[7].d?'여행 중':'다녀옴'}</div></div><div class="tabs">`;
+ D.forEach((x,i)=>h+=`<button class="tab ${i===di?'on':''}" data-d="${i}">${x.d===T?'<i>오늘</i>':''}<b>${+x.d.slice(8)}일</b><small>${x.w} · ${x.a}</small></button>`);
+ h+='</div>';
+ const M=marks(d),F=foodM(d),ap=M.concat(F);
+ const q0=d.s.filter(s=>s.la!=null&&!s.x),route=q0.length>1?U('dir/',{origin:q0[0].q,destination:q0[q0.length-1].q,waypoints:q0.slice(1,-1).slice(0,8).map(s=>s.q).join('|'),travelmode:'driving'}):pl(q0[0].q);
+ let mp;
+ if(gm){const E=encodeURIComponent,e=q0.length>1?EB('directions','origin='+E(q0[0].q)+'&destination='+E(q0[q0.length-1].q)+(q0.length>2?'&waypoints='+q0.slice(1,-1).map(s=>E(s.q)).join('|'):'')+'&mode=driving'):EB('place','q='+E(q0[0].q));mp=`<iframe src="${e}" loading="lazy" referrerpolicy="no-referrer"></iframe>`}
+ else{const mm=meOK(M)?[{ty:'m',la:me.la,lo:me.lo}]:[];mp=svg(ap.concat(mm))}
+ h+=`<div class="card"><h2>${d.ti}</h2><div class="rt">${d.rt}</div><div class="stay">${d.stay}</div><div class="map" id="mp">${mp}</div>${pop!=null&&!gm?popF(d,pop):''}
+ <div class="lg"><span>🍜 유명 맛집</span><span>🌿 로컬 맛집</span><span>🔵 내 위치</span></div>
+ <div class="row"><a class="btn" target="_blank" rel="noopener" href="${route}">Google 지도로 전체 경로</a><a class="btn g" target="_blank" rel="noopener" href="https://www.google.com/search?q=${encodeURIComponent(W[di][3]+' 날씨')}">☀ 날씨(구글)</a><button class="btn g" data-a="loc">📍 내 위치</button></div></div>`;
+ const ni=nowIdx(d);let n=0;
+ h+='<div class="card" style="padding:6px 14px">'+d.s.map((s,i)=>{const nm=s.la!=null&&!s.x?++n:'';return `<div class="st ${i===ni?'now':''}" data-s="${i}"><div class="t">${s.t}</div><div class="n ${nm?'':'x'}">${nm||'·'}</div><div><b>${s.n}</b><small>${fee(s.fee)}</small></div></div>`}).join('')+'</div>';
+ if(si!=null)h+=sheet(d,si);
+ $('#app').innerHTML=h}
+function sheet(d,i){
+ const s=d.s[i],ok=s.la!=null&&!s.x;let m='',info='';
+ if(ok){const M=marks(d,i),F=foodM(d,s),ps=meOK(M)?[{la:me.la,lo:me.lo},{la:s.la,lo:s.lo}]:null;
+  const mm=ps?[{ty:'m',la:me.la,lo:me.lo}]:[];
+  m=`<div class="map">${gm?`<iframe src="${me?EB('directions','origin='+me.la+','+me.lo+'&destination='+encodeURIComponent(s.q)+'&mode=driving'):EB('place','q='+encodeURIComponent(s.q))}"></iframe>`:svg(M.concat(F,mm),ps)}</div>`;
+  info=me?(ps?`<div class="sub" style="margin-top:8px">내 위치에서 직선거리 약 ${hv(me.la,me.lo,s.la,s.lo).toFixed(1)} km</div>`:`<div class="sub" style="margin-top:8px">현재 위치가 여행지에서 멀어 지도에는 표시하지 않아요 (Google 길찾기는 가능)</div>`):'<div class="sub" style="margin-top:8px">📍 내 위치를 켜면 현재 위치와 경로선이 표시돼요</div>'}
+ else m='<div class="sub">지도에 표시하지 않는 일정이에요.</div>';
+ return `<div class="sh"><div><button class="bk" data-a="bk">← ${d.d.slice(5).replace('-','/')} 일정</button>
+ <div class="card"><h2>${s.n}</h2><div class="rt">${s.t}</div><div class="kv"><span>요금</span><div>${fee(s.fee)}</div><span>구성·메뉴</span><div>${s.mn||'—'}</div>${s.nt?`<span>메모</span><div>${s.nt}</div>`:''}</div></div>
+ <div class="card"><h2>위치</h2>${m}${info}${pop!=null&&ok&&!gm?popF(d,pop):''}
+ <div class="lg"><span>🍜 유명 맛집</span><span>🌿 로컬 맛집</span></div>
+ <div class="row"><a class="btn" target="_blank" rel="noopener" href="${nav(s.q)}">내 위치에서 길찾기</a><a class="btn g" target="_blank" rel="noopener" href="${pl(s.q)}">Google 지도</a><button class="btn g" data-a="loc">📍 내 위치</button></div></div></div></div>`}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-d],[data-s],[data-a],[data-k],[data-o]');if(!t)return;
+ if(t.dataset.d!=null){di=+t.dataset.d;pop=null;si=null;gm=false}
+ else if(t.dataset.o!=null){di=+t.dataset.o;hm=false;pop=null;si=null;gm=false}
+ else if(t.dataset.s!=null){si=+t.dataset.s;pop=null}
+ else if(t.dataset.k){const k=t.dataset.k;if(k[0]==='f')pop=+k.slice(1);else{si=+k.slice(1)}}
+ else if(t.dataset.a==='bk'){si=null;pop=null}
+ else if(t.dataset.a==='home'){hm=true;si=null;pop=null;gm=false}
+ else if(t.dataset.a==='gm')gm=!gm;
+ else if(t.dataset.a==='loc'){
+  if(!navigator.geolocation){toast('이 환경에서는 위치를 사용할 수 없어요');return}
+  if(!watch)watch=navigator.geolocation.watchPosition(p=>{me={la:p.coords.latitude,lo:p.coords.longitude};R()},()=>toast('위치 권한을 허용해 주세요'),{enableHighAccuracy:true,maximumAge:15000});
+  return}
+ const y=window.scrollY,tp=t.dataset.o!=null||t.dataset.a==='home';R();window.scrollTo(0,tp?0:t.dataset.d==null?y:0)});
+R();
+</script></body></html>
